@@ -7,7 +7,7 @@ edition = "2024"
 doc = ["dep:rstest", "dep:egui_kittest"]
 
 [dependencies]
-anyhow = "=1.0.104"
+anyhow = "=1.0.105"
 eframe = { version = "=0.37.0", features = ["wgpu"] }
 egui = "=0.37.0"
 env_logger = "=0.11.11"
